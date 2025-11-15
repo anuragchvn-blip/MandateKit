@@ -1,0 +1,20 @@
+{
+  "name": "mandatekit-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "node": "node --import tsx node-backend.ts",
+    "relayer": "node --import tsx relayer-service.ts",
+    "advanced": "node --import tsx advanced-features.ts"
+  },
+  "dependencies": {
+    "@mandatekit/sdk": "file:../",
+    "viem": "^2.0.0",
+    "tsx": "^4.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}

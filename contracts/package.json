@@ -1,0 +1,24 @@
+{
+  "name": "@mandatekit/contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for MandateKit recurring payment system",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:polygon": "hardhat run scripts/deploy.ts --network polygon",
+    "deploy:mumbai": "hardhat run scripts/deploy.ts --network mumbai",
+    "verify:polygon": "hardhat verify --network polygon",
+    "node": "hardhat node"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@typechain/hardhat": "^9.1.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.3.0"
+  }
+}
